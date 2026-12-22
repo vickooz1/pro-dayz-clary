@@ -184,4 +184,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*DayZ · Updated 2026-12-20 · Shared under the MIT License*
+*DayZ · Updated 2026-12-22 · Shared under the MIT License*
